@@ -6,7 +6,7 @@ Mod developer: Lirin's Workshop.
 
 ## Download
 
-Get the newest GibbousAccess zip (for example GibbousAccess-1.0.1.zip) from the Releases page of this repository. It contains:
+Get the newest GibbousAccess zip (for example GibbousAccess-1.0.2.zip) from the Releases page of this repository. It contains:
 
 - GibbousAccessSetup.exe, the installer. It speaks your Windows language (you can change it at the top), finds the game in your Steam libraries by itself, installs the mod and can remove it again. It only adds files to the game folder (version.dll and the A11y folder); the game's own files and your saves are never changed.
 - Gibbous accessibility readme.html, the full manual with every key, in all 14 languages of the game. Choose the language at the top of the page.
@@ -23,7 +23,7 @@ Close the game, run the installer, choose Install, then start the game from Stea
 - Don's diary (the game's task notebook) page by page, with new and finished tasks announced; letters, case files, the butcher's diary and other documents line by line.
 - Every puzzle screen works from the keyboard and says its state in words: the file cabinet, the pentagram bookcase, the Inner Sanctum letter and triangle locks, the Heads-R-Us heads, the Shoggoth pit cage, the planetarium, Olmstein's pod, the world map and sign, the R'lyeh islands and transformations. The mod never gives solutions.
 - Says the name of each location when you enter it; D describes the location, Shift+D the selected character.
-- F2 turns reading of the game's voiced lines (dialogue, video subtitles, radio) on and off, for players who follow the English voices. The game itself has no such key. The setting is remembered, and R still repeats the last line.
+- F8 turns reading of the game's voiced lines (dialogue, video subtitles, radio) on and off, for players who follow the English voices. The game itself has no such key (its F1 to F4, F6 and F7 are hidden cheat keys, F5 and F9 quick save and load, so the mod uses F8). The setting is remembered, and R still repeats the last line.
 - Audio descriptions of all videos (intro, cutscenes, ending, credits) and of the game's own animated scenes, spoken in the pauses between the game's lines.
 - Follows the game's language and changes with it at once: English, French, Italian, German, Spanish, Simplified Chinese, Japanese, Korean, Russian, Romanian, Hungarian, Arabic, Polish and Portuguese (Brazil).
 
