@@ -59,6 +59,11 @@
     "knownHashes": [
       {
         "file": "A11y/GibbousAccess.dll",
+        "sha256": "42a6606ca9465ffa781f0bd5b28a31b47fe2b67931005a768ed2e95db25bea94",
+        "version": "1.0.3"
+      },
+      {
+        "file": "A11y/GibbousAccess.dll",
         "sha256": "2c47a7ee9247a10abd2bca474c0bf0f0175912429a1b8bf6366643bff2f9a941",
         "version": "1.0.2"
       },
