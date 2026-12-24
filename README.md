@@ -6,7 +6,7 @@ Mod developer: Lirin's Workshop.
 
 ## Download
 
-Get the newest GibbousAccess zip (for example GibbousAccess-1.0.2.zip) from the Releases page of this repository. It contains:
+Get the newest GibbousAccess zip (for example GibbousAccess-1.0.3.zip) from the Releases page of this repository. It contains:
 
 - GibbousAccessSetup.exe, the installer. It speaks your Windows language (you can change it at the top), finds the game in your Steam libraries by itself, installs the mod and can remove it again. It only adds files to the game folder (version.dll and the A11y folder); the game's own files and your saves are never changed.
 - Gibbous accessibility readme.html, the full manual with every key, in all 14 languages of the game. Choose the language at the top of the page.
